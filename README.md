@@ -25,12 +25,12 @@ I believe in building innovative solutions that solve meaningful problems and pu
 
 * **Upcoming SDE** @ HPE
 * **Global Ambassador** @ PyTorch
-* **Lead Researcher** @ Centre for Advanced Scientific and Industrial Research, MAHE
+* **Head Researcher** for schneider electric @ [ecitis](https://www.ecitis.org/), MAHE
 * Nvidia Inception
 
 ## Previously
 
-* **AI Engineer Intern** @ Boston
+* **AI Engineer Intern** @ Boston Limited
 * **AI Engineer Intern** @ ZuuZ *(NVIDIA Inception)*
 * **SDE Intern** @ Brilyant
 * **SDE Intern** @ ARTPARK, IISc Bangalore
